@@ -43,10 +43,3 @@ flutter analyze
 flutter test
 ```
 
-## Still to test on a physical device
-
-This first version does not talk to real hardware. On a physical Android phone you should still confirm:
-
-- Layout, status bar colour, and system back on a real screen
-- That the simulated NFC check-in instructions feel clear while holding a phone
-- Future work: a real NFC wristband read, and real spoken trip updates (both are simulated here)
